@@ -5,10 +5,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fil\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Language-Team: Filipino <https://translate.luanti.ch/projects/mt-mods/"
+"player_list/fil/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 "
 "|| n % 10 == 6 || n % 10 == 9);\n"
+"PO-Revision-Date: 2026-12-01 20:46+0000\n"
+"X-Generator: Weblate 2026.8.1\n"
 
 #: mod.conf
 #: init.lua:68
