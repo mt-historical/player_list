@@ -9,7 +9,7 @@ msgstr ""
 "Language-Team: Finnish <https://translate.luanti.ch/projects/mt-mods/"
 "player_list/fi/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-10-26 12:48+0000\n"
+"PO-Revision-Date: 2026-12-01 20:46+0000\n"
 "X-Generator: Weblate 2026.8.1\n"
 
 #: mod.conf
